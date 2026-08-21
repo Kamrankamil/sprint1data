@@ -1,0 +1,201 @@
+Customer_ID,Customer_Name,Email,State,Anonymous_Customer_ID
+CUST001,Dana Blue,Not Available,Oregon,BC-81ddee8a
+CUST002,Fred Stone,Not Available,Washington,BC-7b81147a
+CUST003,Bob White,user2@email.com,Washington,BC-56024914
+CUST004,Bob White,Not Available,Washington,BC-6e004678
+CUST005,Charlie Tan,user4@email.com,California,BC-cb72e85d
+CUST006,Charlie Tan,Not Available,Washington,BC-0b4a7fb1
+CUST007,Fred Stone,user6@email.com,Or,BC-bafc4e2e
+CUST008,Dana Blue,user7@email.com,Oregon,BC-5273e085
+CUST009,Eve Gray,Not Available,Washington,BC-787bfea4
+CUST010,Eve Gray,user9@email.com,Oregon,BC-9718cd08
+CUST011,Fred Stone,user10@email.com,Oregon,BC-9177035f
+CUST012,Dana Blue,Not Available,Or,BC-27b9b362
+CUST013,Dana Blue,user12@email.com,Washington,BC-38467b40
+CUST014,Charlie Tan,user13@email.com,Washington,BC-25854c23
+CUST015,Bob White,Not Available,California,BC-adcb2978
+CUST016,Bob White,Not Available,Oregon,BC-1030bc9d
+CUST017,Bob White,user16@email.com,Oregon,BC-db244a02
+CUST018,Dana Blue,Not Available,California,BC-8052280c
+CUST019,Eve Gray,Not Available,Ca,BC-855512a5
+CUST020,Bob White,Not Available,California,BC-f6942ec5
+CUST021,Fred Stone,Not Available,Washington,BC-21a670c4
+CUST022,Dana Blue,Not Available,Washington,BC-e9231365
+CUST023,Fred Stone,Not Available,Washington,BC-76c4b0f0
+CUST024,Dana Blue,Not Available,California,BC-0dce1f10
+CUST025,Bob White,user24@email.com,Washington,BC-2e8baea5
+CUST026,Bob White,Not Available,Or,BC-10bed403
+CUST027,Fred Stone,Not Available,Washington,BC-4b583796
+CUST028,Charlie Tan,user27@email.com,Oregon,BC-458a686e
+CUST029,Charlie Tan,Not Available,Ca,BC-0f97955a
+CUST030,Dana Blue,Not Available,Ca,BC-b872bd62
+CUST031,Eve Gray,user30@email.com,Or,BC-dd42c742
+CUST032,Dana Blue,Not Available,Washington,BC-ce2a1c16
+CUST033,Fred Stone,Not Available,Or,BC-205c3ea8
+CUST034,Charlie Tan,Not Available,California,BC-15abc5e4
+CUST035,Bob White,Not Available,Oregon,BC-94333dee
+CUST036,Fred Stone,Not Available,Washington,BC-29333a17
+CUST037,Dana Blue,Not Available,Oregon,BC-4e0085d3
+CUST038,Fred Stone,user37@email.com,Oregon,BC-d7a33ba3
+CUST039,Alice Green,Not Available,Oregon,BC-53b9c0ee
+CUST040,Dana Blue,user39@email.com,Ca,BC-28fd84fd
+CUST041,Fred Stone,Not Available,Washington,BC-20b340cf
+CUST042,Bob White,Not Available,Washington,BC-89558b51
+CUST043,Eve Gray,user42@email.com,Washington,BC-f8189787
+CUST044,Fred Stone,Not Available,Or,BC-7e92d347
+CUST045,Bob White,user44@email.com,Oregon,BC-b3bdc435
+CUST046,Fred Stone,Not Available,California,BC-29fc5263
+CUST047,Dana Blue,user46@email.com,Washington,BC-81427d53
+CUST048,Bob White,user47@email.com,Washington,BC-cc88a622
+CUST049,Dana Blue,Not Available,Oregon,BC-0095f7b2
+CUST050,Dana Blue,user49@email.com,Washington,BC-1138ad24
+CUST051,Charlie Tan,user50@email.com,Ca,BC-81485156
+CUST052,Fred Stone,Not Available,California,BC-48db410f
+CUST053,Fred Stone,Not Available,Ca,BC-09caad69
+CUST054,Charlie Tan,user53@email.com,Oregon,BC-121e399d
+CUST055,Alice Green,Not Available,Ca,BC-3c615762
+CUST056,Alice Green,Not Available,Washington,BC-bb91b2f4
+CUST057,Charlie Tan,user56@email.com,Washington,BC-144410c1
+CUST058,Alice Green,Not Available,California,BC-fabcf6df
+CUST059,Charlie Tan,Not Available,Oregon,BC-72411c9b
+CUST060,Dana Blue,user59@email.com,Washington,BC-313f92e0
+CUST061,Fred Stone,user60@email.com,Or,BC-fdd4dc62
+CUST062,Eve Gray,Not Available,Or,BC-ad335142
+CUST063,Bob White,Not Available,Oregon,BC-befedca1
+CUST064,Fred Stone,user63@email.com,California,BC-c73512d5
+CUST065,Charlie Tan,user64@email.com,California,BC-41683452
+CUST066,Fred Stone,Not Available,Or,BC-b928df7f
+CUST067,Bob White,user66@email.com,Oregon,BC-c715d0a1
+CUST068,Charlie Tan,user67@email.com,Washington,BC-4a1bc7dc
+CUST069,Fred Stone,Not Available,Washington,BC-8106fbc8
+CUST070,Charlie Tan,user69@email.com,Ca,BC-269cc7dd
+CUST071,Eve Gray,user70@email.com,Or,BC-7d1991e0
+CUST072,Charlie Tan,user71@email.com,California,BC-6bd7e6c9
+CUST073,Alice Green,user72@email.com,California,BC-5bbdade2
+CUST074,Alice Green,user73@email.com,Washington,BC-1aa0e788
+CUST075,Alice Green,Not Available,California,BC-f699e1c7
+CUST076,Dana Blue,Not Available,California,BC-d2d97447
+CUST077,Fred Stone,user76@email.com,Oregon,BC-1f5aadf4
+CUST078,Eve Gray,Not Available,Oregon,BC-3c7193c6
+CUST079,Charlie Tan,user78@email.com,Ca,BC-08697f2c
+CUST080,Alice Green,user79@email.com,Oregon,BC-4d208c68
+CUST081,Bob White,user80@email.com,Oregon,BC-5e18819c
+CUST082,Dana Blue,user81@email.com,Washington,BC-d1956738
+CUST083,Alice Green,user82@email.com,Or,BC-d697bcc7
+CUST084,Alice Green,Not Available,Oregon,BC-b1676c7b
+CUST085,Charlie Tan,user84@email.com,Oregon,BC-9e537003
+CUST086,Alice Green,user85@email.com,California,BC-d506de3f
+CUST087,Eve Gray,Not Available,Oregon,BC-9efaf893
+CUST088,Bob White,Not Available,Oregon,BC-f21c21f9
+CUST089,Charlie Tan,user88@email.com,Washington,BC-9cf0be1a
+CUST090,Bob White,user89@email.com,Oregon,BC-d5837a26
+CUST091,Alice Green,Not Available,Oregon,BC-2d5e4c62
+CUST092,Dana Blue,user91@email.com,Oregon,BC-957cc5f5
+CUST093,Charlie Tan,user92@email.com,Washington,BC-305f7afe
+CUST094,Bob White,Not Available,California,BC-b32b9ba0
+CUST095,Charlie Tan,Not Available,Oregon,BC-99114aed
+CUST096,Alice Green,Not Available,Oregon,BC-acaa3f97
+CUST097,Bob White,user96@email.com,Oregon,BC-f40e502d
+CUST098,Bob White,user97@email.com,Or,BC-7e560d76
+CUST099,Fred Stone,Not Available,Or,BC-f52fbfd3
+CUST100,Fred Stone,user99@email.com,California,BC-78ebf11f
+CUST101,Bob White,Not Available,Washington,BC-ba0c65ce
+CUST102,Eve Gray,Not Available,Or,BC-bf025609
+CUST103,Eve Gray,Not Available,Washington,BC-7d66a22e
+CUST104,Dana Blue,user103@email.com,Or,BC-d94c2932
+CUST105,Eve Gray,Not Available,Ca,BC-1ba704ac
+CUST106,Eve Gray,user105@email.com,Ca,BC-aac9e3da
+CUST107,Bob White,user106@email.com,Oregon,BC-3a59b166
+CUST108,Fred Stone,Not Available,Washington,BC-1c0cb183
+CUST109,Alice Green,user108@email.com,Oregon,BC-3c3070ad
+CUST110,Eve Gray,Not Available,Oregon,BC-41565ee3
+CUST111,Bob White,Not Available,Oregon,BC-4cbb6773
+CUST112,Dana Blue,Not Available,Washington,BC-d5b86d6a
+CUST113,Eve Gray,user112@email.com,California,BC-33000786
+CUST114,Bob White,Not Available,California,BC-ca9ed9c8
+CUST115,Dana Blue,user114@email.com,Oregon,BC-f1a44d4d
+CUST116,Alice Green,Not Available,Or,BC-98f1407c
+CUST117,Charlie Tan,Not Available,Ca,BC-2f5b74cf
+CUST118,Dana Blue,user117@email.com,Oregon,BC-73981a58
+CUST119,Charlie Tan,user118@email.com,Ca,BC-494dbcc7
+CUST120,Eve Gray,Not Available,Oregon,BC-d7bd59e8
+CUST121,Dana Blue,user120@email.com,Oregon,BC-caeed367
+CUST122,Alice Green,Not Available,Oregon,BC-6e885337
+CUST123,Charlie Tan,Not Available,California,BC-9f8e2afe
+CUST124,Eve Gray,Not Available,Or,BC-54e5ce30
+CUST125,Alice Green,user124@email.com,Washington,BC-12090345
+CUST126,Eve Gray,Not Available,Ca,BC-5ac8104b
+CUST127,Dana Blue,user126@email.com,Oregon,BC-0c01c1a4
+CUST128,Bob White,user127@email.com,Oregon,BC-fb6d3d37
+CUST129,Dana Blue,Not Available,Washington,BC-9c017c4c
+CUST130,Fred Stone,Not Available,California,BC-e7466bfe
+CUST131,Dana Blue,Not Available,Washington,BC-c76e9c34
+CUST132,Fred Stone,user131@email.com,Ca,BC-8d00ad80
+CUST133,Charlie Tan,user132@email.com,California,BC-e0df2a2c
+CUST134,Dana Blue,Not Available,California,BC-dc18f1d0
+CUST135,Eve Gray,Not Available,Washington,BC-8219d751
+CUST136,Dana Blue,Not Available,California,BC-8e1b0405
+CUST137,Dana Blue,user136@email.com,Washington,BC-c57490a8
+CUST138,Fred Stone,Not Available,Or,BC-15b699ec
+CUST139,Bob White,Not Available,Or,BC-9b776092
+CUST140,Charlie Tan,user139@email.com,Ca,BC-78405ae1
+CUST141,Fred Stone,Not Available,California,BC-f0b51e02
+CUST142,Bob White,user141@email.com,Oregon,BC-8bfca2fc
+CUST143,Dana Blue,user142@email.com,Oregon,BC-d69eb3f9
+CUST144,Fred Stone,Not Available,Washington,BC-0c4a7df5
+CUST145,Dana Blue,Not Available,Washington,BC-80d9a21e
+CUST146,Dana Blue,Not Available,California,BC-bf4b7ffb
+CUST147,Bob White,user146@email.com,Oregon,BC-8fec6a95
+CUST148,Eve Gray,Not Available,Washington,BC-5ecddc79
+CUST149,Bob White,Not Available,Washington,BC-8b418f9f
+CUST150,Eve Gray,user149@email.com,Ca,BC-36b3236d
+CUST151,Eve Gray,Not Available,Ca,BC-d52abd57
+CUST152,Charlie Tan,Not Available,Washington,BC-65c26659
+CUST153,Fred Stone,Not Available,California,BC-46edb4c4
+CUST154,Bob White,user153@email.com,Oregon,BC-07c73ca6
+CUST155,Fred Stone,Not Available,California,BC-15b31589
+CUST156,Bob White,user155@email.com,California,BC-9c7aa895
+CUST157,Alice Green,Not Available,Ca,BC-0bafcf3f
+CUST158,Fred Stone,user157@email.com,Or,BC-947f674d
+CUST159,Alice Green,Not Available,Ca,BC-34b4e818
+CUST160,Fred Stone,Not Available,Oregon,BC-ac6668f4
+CUST161,Charlie Tan,user160@email.com,Washington,BC-60f7449d
+CUST162,Fred Stone,Not Available,Washington,BC-611b4149
+CUST163,Bob White,Not Available,Or,BC-fb28f3b4
+CUST164,Eve Gray,user163@email.com,Ca,BC-38ccdee7
+CUST165,Eve Gray,user164@email.com,Washington,BC-d2b8c63a
+CUST166,Eve Gray,Not Available,Washington,BC-8871df38
+CUST167,Eve Gray,Not Available,California,BC-c1fec9c6
+CUST168,Charlie Tan,Not Available,Ca,BC-ffa60f52
+CUST169,Charlie Tan,user168@email.com,Oregon,BC-ecbaa84b
+CUST170,Alice Green,user169@email.com,Oregon,BC-89047437
+CUST171,Dana Blue,user170@email.com,Oregon,BC-1028f073
+CUST172,Charlie Tan,Not Available,Washington,BC-010bc5a7
+CUST173,Bob White,user172@email.com,Washington,BC-21cb9232
+CUST174,Dana Blue,user173@email.com,Or,BC-14e97840
+CUST175,Eve Gray,Not Available,Washington,BC-693e0989
+CUST176,Bob White,Not Available,Washington,BC-19ee6b1e
+CUST177,Fred Stone,user176@email.com,California,BC-6ea96ece
+CUST178,Charlie Tan,user177@email.com,Ca,BC-f7731807
+CUST179,Eve Gray,user178@email.com,Oregon,BC-b6bbfc8d
+CUST180,Fred Stone,user179@email.com,California,BC-719f458d
+CUST181,Eve Gray,Not Available,Oregon,BC-20169e15
+CUST182,Dana Blue,user181@email.com,Washington,BC-45bc9d65
+CUST183,Charlie Tan,user182@email.com,Washington,BC-5a011965
+CUST184,Bob White,Not Available,Ca,BC-3bd45bca
+CUST185,Charlie Tan,user184@email.com,Oregon,BC-65d14929
+CUST186,Eve Gray,Not Available,Washington,BC-019c5a1a
+CUST187,Alice Green,Not Available,California,BC-06ccb138
+CUST188,Alice Green,user187@email.com,California,BC-2684413d
+CUST189,Dana Blue,Not Available,Oregon,BC-1d225cb5
+CUST190,Alice Green,Not Available,Oregon,BC-88d64020
+CUST191,Charlie Tan,Not Available,Washington,BC-95137850
+CUST192,Dana Blue,Not Available,Oregon,BC-6f7c7871
+CUST193,Charlie Tan,user192@email.com,Ca,BC-c6a95ebc
+CUST194,Alice Green,Not Available,Oregon,BC-b23ed33e
+CUST195,Alice Green,Not Available,Washington,BC-9fe510ba
+CUST196,Bob White,Not Available,Oregon,BC-22908f64
+CUST197,Bob White,user196@email.com,Washington,BC-ff6e8fb4
+CUST198,Fred Stone,Not Available,Washington,BC-820cca40
+CUST199,Fred Stone,Not Available,Ca,BC-a12d948b
+CUST200,Dana Blue,user199@email.com,California,BC-c231559f

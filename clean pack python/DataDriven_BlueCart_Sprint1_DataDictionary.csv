@@ -1,0 +1,19 @@
+Dataset,Variable,Data_Type,Classification,Description,Valid_Range_or_Format,Relationship
+Transactions,Order_ID,Integer / Text,Nominal,Unique identifier for each order,Unique non-null value,Primary key in Transactions
+Transactions,Customer_ID,Text,Nominal,Unique customer identifier,Valid customer ID,Foreign key to Customers.Customer_ID
+Transactions,Order_Date,Datetime,Temporal,Date of customer order,Valid date,None
+Transactions,Total_Sales,Float,Continuous,Total monetary value of an order,> 0,None
+Customers,Customer_ID,Text,Nominal,Unique customer identifier,Unique customer ID,Primary key in Customers
+Customers,Customer_Name,Text,Nominal,Customer full name,Text,None
+Customers,Email,Text,Nominal,Customer email address,Email or Not Available,None
+Customers,State,Text,Nominal,Customer state,Standardised state label,None
+Marketing,Campaign_ID,Text / Integer,Nominal,Unique marketing campaign identifier,Valid campaign ID,Primary key in Marketing
+Marketing,Channel,Text,Nominal,Marketing communication channel,Standardised label,None
+Marketing,Date,Datetime,Temporal,Campaign activity date,Valid date,None
+Marketing,Reach,Integer / Float,Discrete,Number of people reached by campaign,>= 0,None
+Marketing,CTR,Float,Continuous,Click-through rate expressed as decimal,0 to 1,None
+Inventory,SKU,Text,Nominal,Stock keeping unit,Unique product code,Primary key in Inventory
+Inventory,Product_Name,Text,Nominal,Product name,Text,None
+Inventory,Stock,Integer,Discrete,Quantity currently held in inventory,>= 0,None
+Inventory,Unit_Price,Float,Continuous,Numeric product unit price,> 0,None
+Inventory,Currency,Text,Nominal,Original currency symbol of unit price,"$, €, £ or missing",None
